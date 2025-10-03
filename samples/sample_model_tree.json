@@ -1,0 +1,55 @@
+{
+  "name": "Decision Tree IDS Model",
+  "type": "decision_tree",
+  "description": "Decision tree classifier for detecting network attacks",
+  "weights": {
+    "tree": {
+      "feature": 6,
+      "threshold": 10000,
+      "left": {
+        "feature": 17,
+        "threshold": 0.5,
+        "left": {
+          "feature": 12,
+          "threshold": 200,
+          "left": {
+            "leaf": true,
+            "value": 0
+          },
+          "right": {
+            "leaf": true,
+            "value": 1
+          }
+        },
+        "right": {
+          "leaf": true,
+          "value": 1
+        }
+      },
+      "right": {
+        "feature": 13,
+        "threshold": 5,
+        "left": {
+          "leaf": true,
+          "value": 0
+        },
+        "right": {
+          "leaf": true,
+          "value": 1
+        }
+      }
+    },
+    "confidence": 0.87
+  },
+  "parameters": {
+    "max_depth": 4,
+    "min_samples_split": 10,
+    "criterion": "gini"
+  },
+  "metadata": {
+    "trained": "2025-10-01T14:00:00Z",
+    "training_samples": 8000,
+    "framework": "scikit-learn",
+    "version": "1.0"
+  }
+}
